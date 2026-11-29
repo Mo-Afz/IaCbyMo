@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and edit the values.
+# terraform.tfvars is excluded from version control by .gitignore.
+
+# Required: the public half of your SSH key pair (ssh-rsa, at least 2048 bits).
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2E... user@example.com"

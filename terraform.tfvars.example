@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars and edit the values.
+# terraform.tfvars is excluded from version control by .gitignore.
+
+# Required: the public half of your SSH key pair (ssh-rsa, at least 2048 bits).
+# Never put a private key in this file or anywhere in the repository.
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2E... user@example.com"
+
+# Optional overrides. Defaults are defined in variables.tf.
+# location            = "eastus"
+# resource_group_name = "rg-IaCbyMo"
+# instance_count      = 2
+# sku                 = "Standard_DS1_v2"
+# ssh_source_prefix   = "VirtualNetwork"
