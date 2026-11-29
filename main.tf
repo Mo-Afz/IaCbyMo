@@ -40,7 +40,7 @@ module "compute" {
   sku                 = var.sku
   enable_premium      = var.enable_premium
 
-  depends_on = [module.networking] # ✅ Wait for networking before compute
+  depends_on = [module.networking] # Wait for networking before compute
 }
 
 module "governance" {
@@ -48,5 +48,5 @@ module "governance" {
   location            = var.location
   resource_group_name = var.resource_group_name
 
-  depends_on = [module.compute] # ✅ Policies deploy last
+  depends_on = [module.compute] # Policies deploy last
 }
